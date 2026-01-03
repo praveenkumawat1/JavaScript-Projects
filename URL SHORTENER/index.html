@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>URL Shortener</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="card">
+      <h2>URL Shortener</h2>
+      <p>Paste a long URL to make it short</p>
+
+      <input type="text" id="urlInput" placeholder="Enter long URL..." />
+
+      <button onclick="shortenURL()">Shorten URL</button>
+
+      <div class="result" id="resultBox">
+        <div id="shortUrl"></div>
+        <div class="copy" onclick="copyURL()">Copy</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

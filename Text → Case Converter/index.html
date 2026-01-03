@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Text → Case Converter (Pro)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="card">
+      <h2>Text → Case Converter</h2>
+      <p>Convert text into different formats instantly</p>
+
+      <textarea
+        id="inputText"
+        placeholder="Type or paste text here..."
+      ></textarea>
+
+      <div class="buttons">
+        <button onclick="toUpper()">UPPERCASE</button>
+        <button onclick="toLower()">lowercase</button>
+        <button onclick="toTitle()">Title Case</button>
+        <button onclick="toSnake()">snake_case</button>
+      </div>
+
+      <div class="output" id="outputBox">
+        <div id="outputText"></div>
+        <div class="copy" onclick="copyText()">Copy</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
